@@ -1,0 +1,11 @@
+C:\Users\User\Desktop\visual studio\Web-HomeWork 01\Business-Object\obj\Debug\net9.0\Business-Object.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\visual studio\Web-HomeWork 01\Business-Object\obj\Debug\net9.0\Business-Object.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\visual studio\Web-HomeWork 01\Business-Object\obj\Debug\net9.0\Business-Object.AssemblyInfo.cs
+C:\Users\User\Desktop\visual studio\Web-HomeWork 01\Business-Object\obj\Debug\net9.0\Business-Object.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\visual studio\Web-HomeWork 01\Business-Object\bin\Debug\net9.0\Business-Object.deps.json
+C:\Users\User\Desktop\visual studio\Web-HomeWork 01\Business-Object\bin\Debug\net9.0\Business-Object.dll
+C:\Users\User\Desktop\visual studio\Web-HomeWork 01\Business-Object\bin\Debug\net9.0\Business-Object.pdb
+C:\Users\User\Desktop\visual studio\Web-HomeWork 01\Business-Object\obj\Debug\net9.0\Business-Object.dll
+C:\Users\User\Desktop\visual studio\Web-HomeWork 01\Business-Object\obj\Debug\net9.0\refint\Business-Object.dll
+C:\Users\User\Desktop\visual studio\Web-HomeWork 01\Business-Object\obj\Debug\net9.0\Business-Object.pdb
+C:\Users\User\Desktop\visual studio\Web-HomeWork 01\Business-Object\obj\Debug\net9.0\ref\Business-Object.dll
